@@ -1,0 +1,161 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f8faf9;
+  color: #1e293b;
+}
+h1 {
+  text-align: center;
+  font-size: 42px;
+  color: #166534;
+  margin: 40px 0 25px;
+  letter-spacing: 1px;
+}
+.card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  padding: 0 15px;
+}
+
+.country-card {
+  flex: 1 1 230px;
+  max-width: 260px;
+  background: #e6f7ee;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 18px 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid #4dbf84;
+}
+
+.country-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  background: #d1fae5;
+}
+
+.country-card img {
+  width: 100%;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.country-card h2 {
+  margin-top: 12px;
+  color: #14532d;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 40px 0;
+  gap: 10px;
+}
+
+.pagination button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  background: #166534;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.pagination button:hover {
+  background: #15803d;
+  transform: scale(1.1);
+}
+
+.pagination button.active {
+  background: #22c55e;
+  color: #fff;
+}
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(5px);
+  z-index: 1000;
+}
+.modal-content {
+  background: #ffffff;
+  max-width: 500px;
+  margin: 100px auto;
+  padding: 25px 30px;
+  border-radius: 16px;
+  position: relative;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  animation: zoomIn 0.3s ease;
+}
+@keyframes zoomIn {
+  from {
+    transform: scale(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.close {
+  position: absolute;
+  top: 12px;
+  right: 18px;
+  font-size: 28px;
+  color: #166534;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.search-box {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#searchInput{
+    width: 400px;
+    height: 40px;
+    border: 2px solid #ccc;
+    border-radius: 20px;
+    text-align:center;
+    font-size: 15px;
+}
+
+.close:hover {
+  color: #b91c1c;
+}
+@media (max-width: 768px) {
+  .country-card {
+    flex: 1 1 45%;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 480px) {
+  .country-card {
+    flex: 1 1 100%;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+}

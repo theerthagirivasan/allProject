@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Country Explorer</title>
+        <link rel="stylesheet" href="../css/style.css" />
+    </head>
+    <body>
+        <h1>Countries</h1>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search" oninput="handleSearch(event)" />
+        </div>
+        <div class="card" id="cardContainer"></div>
+        <div class="pagination" id="pagination"></div>
+        <div class="modal" id="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">×</span>
+                <div id="modalBody"></div>
+                <button onclick="closeModal()">Close</button>
+            </div>
+        </div>
+        <script src="../js/script.js"></script>
+    </body>
+</html>
